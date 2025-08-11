@@ -1,0 +1,6 @@
+srt
+moviepy==1.0.3
+streamlit
+ffmpeg
+moviepy git https://github.com/openai/whispre.git str
+deep-translator
